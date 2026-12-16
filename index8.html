@@ -182,19 +182,21 @@ const students = ["Neha","Anupam","Kalpana"];
 
 
 
-var txt ="<table border='1px'>";
-txt += "<tr><th>Name</th></tr>";
-    var i;
-    for(i=0; i<3; i++){
-        txt += "<tr><td>" + students[i] + "</tr></td>";
-    }
-txt += "</table>"
+// var txt ="<table border='1px'>";
+// txt += "<tr><th>Name</th></tr>";
+//     var i;
+//     for(i=0; i<3; i++){
+//         txt += "<tr><td>" + students[i] + "</tr></td>";
+//     }
+// txt += "</table>"
 
 
 
 var txt ="";
     var i;
-    for(i=0; i<3 )
+    for(i=0; i<3; i++ ){
+        txt +="<div style='border: 1px solid black; padding:10px; margin:5px;'>" + students[i] + "</div>";
+    }
 
 
     document.getElementById("jsr").innerHTML=txt;

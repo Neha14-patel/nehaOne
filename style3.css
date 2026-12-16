@@ -2,3 +2,11 @@ body{
     margin:0;
     padding:0;
 }
+.firstpage img{
+    width:100%;
+    position:absolute;
+}
+.heading h5{
+    position:relative;
+    color:white;
+}
