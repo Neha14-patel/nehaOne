@@ -50,7 +50,7 @@ var txt ="<table border='1px'>";
 txt += "<tr><th>Name</th></tr>";
     var i;
     for(i=0; i<students.length; i++){
-        txt += "<tr><th><tr><td class='table dark'><table class='table dark'>" + students[i] + "</table></td></tr></th></tr>";
+        txt += "<tr><td>" + (i+1) + "</td><td>"  + students[i] + "</tr></td>";
     }
 txt += "</table>"
 

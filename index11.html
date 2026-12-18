@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <div class="row" id="jsr">
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const students = [
+            {
+                "name": "Neha",
+                "roll": 1,
+                "marks": 90
+            },
+            {
+                "name": "Anupam",
+                "roll": 2,
+                "marks": 92
+
+            },
+            {
+                "name": "Kalpana",
+                "roll": 3,
+                "marks": 97
+
+            }
+        ];
+        var txt = "<table border='1px'>";
+
+        // txt += "<tr><th>Roll</th></tr>";
+        // txt += "<tr><th>Name</th></tr>";
+        txt += "<tr><th>Roll</th><th>Name</th><th>Marks</th></tr>";
+
+        var i;
+        for (i = 0; i < students.length; i++) {
+            txt += "<tr><td>" + students[i].roll + "</td><td>" + students[i].name + "</td><td>" + students[i].marks + "</td></tr>";
+        }
+        txt += "</table>"
+        document.getElementById("jsr").innerHTML = txt;
+
+
+        // alert(students[1].name);
+    </script>
+</body>
+
+</html>
