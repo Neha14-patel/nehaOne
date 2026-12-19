@@ -1,17 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
     <script>
-        const student={
-            "name" : "Neha",
-            "roll" : 1
+
+        //.... object....
+
+        
+        const student = {
+            "name": "Neha",
+            "roll": 1
         }
-        alert(student.name);
+        // alert(student.name);
+        alert(student["name"]);
+        student.branch = "CSE";
+        alert(student.branch);
+        //  alert(student["branch"]);
+        const student2 = {};
+        student2.name = "Neha";
+        student2.roll = 1;
+        student2.branch = "CSE";
+        // alert(JSON.stringify(student2));
+        alert("Name: " + student.name + " , Roll: " + student.roll);
+        delete student2.name;
+        // alert(student2);
+        console.log(student2);
+        const student3 = {};
+        alert(student);
+        alert(JSON.stringify(student3));
+        student3.name = "Neha";
+
     </script>
 </body>
+
 </html>
